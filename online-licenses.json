@@ -1,8 +1,8 @@
 {
   "payload": {
     "formatVersion": 1,
-    "revision": 16,
-    "publishedAtUtc": "2026-12-30T08:45:39.8785608+00:00",
+    "revision": 17,
+    "publishedAtUtc": "2026-12-30T09:33:39.2374521+00:00",
     "entries": [
       {
         "enabled": true,
@@ -53,16 +53,16 @@
         }
       },
       {
-        "enabled": false,
+        "enabled": true,
         "license": {
           "formatVersion": 1,
-          "licenseId": "0e45ebced09449fea0fac406123334af",
+          "licenseId": "9d23de1bd91446e9b91fba4431bccf49",
           "customerName": "\u5BA2\u6237-95DFA5DB6D80",
           "productCode": "POLARIS_CONTROL",
           "productName": "Polaris Control",
           "machineCode": "95DFA5DB6D80DBF29779D7B3B33B2C1F71DD910689EBB158FADCFF9ABFB3B9DB",
-          "issuedAtUtc": "2026-10-21T12:00:03.9023988+00:00",
-          "notBeforeUtc": "2026-10-20T16:00:00+00:00",
+          "issuedAtUtc": "2026-12-30T09:33:20.310643+00:00",
+          "notBeforeUtc": "2026-12-29T16:00:00+00:00",
           "expiresAtUtc": null,
           "maxLaunchCount": null,
           "notes": null
@@ -71,5 +71,5 @@
     ]
   },
   "signingKeyId": "C18E4F80D9E4C0962DE5778C196BE4C902B31A2B3C15F579909CC18E72316D1D",
-  "signatureBase64": "ES7HG9uWW8XJXr4Q3mIGEi2g2Y5TAmxtgsScRhp924pL6pqhswU9mSY93MTk3rIsy8me9GmX52/6qDoWzKYFdQ=="
+  "signatureBase64": "YaDWOulrLs8JoKkoeHgd31ZPtOo\u002Bzn90tbV0EU\u002BFiSOxhbqb\u002B\u002BWq3E2jyYQfGNxbqf\u002BW5ZqifmZbxOfq3wb/0Q=="
 }
